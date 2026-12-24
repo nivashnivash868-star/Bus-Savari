@@ -47,3 +47,12 @@ The ZIP contains the application source, images, fonts, tests and database migra
 For another deployment, configure a new project with a D1 binding named `DB` and hosted ChatGPT sign-in. A different host needs its own trusted authentication integration. The API expects identity headers supplied by the hosting platform. Keep that API behind a trusted identity provider.
 
 Your contact address appears in the email link, driver permission check and service tests. Review these values before sharing the source publicly. See FRAMEWORK.md for the underlying framework and runtime instructions.
+
+
+## Client website concept
+
+Travel and coach booking concept with interactive cabin and demo seat selection.
+
+Portfolio demonstration for prospective customers, not a commissioned or operational commercial service. Branding and integrations can be customized subject to asset licenses.
+
+[Designer portfolio](https://my-portfolio-fkmb.vercel.app/)
